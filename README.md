@@ -1,4 +1,4 @@
-<h1 align="center">uD-v</h1>
+<h1 align="center">μDev</h1>
 <p align="center">
   <b>A small dev team from Lviv, Ukraine 🇺🇦 building web apps, bots and backend services</b>
 </p>

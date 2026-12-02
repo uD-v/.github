@@ -35,15 +35,15 @@
 <table align="center">
   <tr>
     <td align="center" width="220">
-      <a href="https://github.com/lopez1k"><img src="https://mudev.agency/assets/team/andrii.webp" width="96" alt="" /><br /><b>Andrii</b></a><br />
+      <a href="https://github.com/lopez1k"><img src="andrii.png" width="96" alt="" /><br /><b>Andrii</b></a><br />
       <sub>Developer · backend</sub>
     </td>
     <td align="center" width="220">
-      <a href="https://github.com/nazarhapak"><img src="https://mudev.agency/assets/team/nazar.webp" width="96" alt="" /><br /><b>Nazar</b></a><br />
+      <a href="https://github.com/nazarhapak"><img src="nazar.png" width="96" alt="" /><br /><b>Nazar</b></a><br />
       <sub>Developer · frontend</sub>
     </td>
     <td align="center" width="220">
-      <a href="https://github.com/FedoliakLA"><img src="https://mudev.agency/assets/team/liubomyr.webp" width="96" alt="" /><br /><b>Liubomyr</b></a><br />
+      <a href="https://github.com/FedoliakLA"><img src="liubomyr.png" width="96" alt="" /><br /><b>Liubomyr</b></a><br />
       <sub>Project manager</sub>
     </td>
   </tr>
